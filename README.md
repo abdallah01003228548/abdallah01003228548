@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Flutter+Developer;Dart+%26+Firebase;MVVM+%26+Feature-Based+Architecture;Building+mobile+apps+that+actually+work" alt="Flutter Developer · Dart & Firebase · MVVM & Feature-Based Architecture" />
 
-[GitHub](https://github.com/abdallah01003228548)
+[GitHub](https://github.com/abdallah01003228548) · [Email](mailto:tarqb131@gmail.com)
 
 </div>
 
@@ -102,6 +102,7 @@ A stories app with local persistence and image picking.
 
 ## Contact
 
+- **Email:** [tarqb131@gmail.com](mailto:tarqb131@gmail.com)
 - **GitHub:** [github.com/abdallah01003228548](https://github.com/abdallah01003228548)
 
 **Build the app. Structure it clean. Ship it working.**
